@@ -2,3 +2,336 @@ html {
   height: 100%;
   width: 100%;
 }
+
+
+
+h2 { text-align: center;
+
+}
+
+h3 { text-align: center; 
+   }
+
+
+
+.box1 {
+  width: 350px; 
+  height: 200px; 
+  background-color: lightblue;
+  border: 2px solid black; 
+  padding: 20px; 
+  margin: 50px; 
+  box-sizing: border-box; /
+  font-family: Arial, Helvetica, sans-serif;
+  margin: auto;
+
+
+
+
+}
+
+.box2 {
+  width: 350px; 
+  height: 200px; 
+  background-color: #add8e6;
+  border: 2px solid black; 
+  padding: 20px; 
+  margin: 50px; 
+  box-sizing: border-box; /
+  font-family: Arial, Helvetica, sans-serif;
+  margin: auto;
+}
+
+.box3 {  width: 350px; 
+      height: 200px; 
+      background-color: #add8e6;
+      border: 2px solid black; 
+      padding: 20px; 
+      margin: 50px; 
+      box-sizing: border-box; /
+      font-family: Arial, Helvetica, sans-serif;
+      margin: auto;
+      }
+
+div {
+
+  text-align: center;
+}
+
+.logos { position: absolute;
+  top: 0;
+  left: 10;
+ margin: 9px;
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+
+.nav-item {
+  text-align: right;
+  overflow: hidden;
+
+
+  }
+
+
+#header { 
+  position: sticky; top: 0;
+display: flex;
+  background-color: #a3a3a3;
+   height: 100px;}
+
+  #header-img { 
+    height: 50px;
+    width:50px;}
+
+    .nav-link a {
+      text-decoration: none;
+      margin: 0;
+      display: flex;}
+
+
+
+      .nav-link a:hover {
+        text-decoration: none;
+      }
+
+      .nav-link a.active {
+        text-decoration: none;
+      }
+
+      #title {
+        font-family: Georgia;
+        color: white;
+        text-align: left ;
+        text-shadow: 2px 2px #f782d8ff;
+        padding-bottom: 10px;
+        padding-left: 20px;
+      }
+     #about {
+       font-family: Open Sans;
+       text-align: center;
+     }
+
+
+
+      #nav-bar {
+      display: flex;
+       align-items: center;
+
+       margin-left: auto;
+
+      margin-right: 40px;
+      }
+
+ul *{
+  list-style: none;
+  display: inline;
+  font-family: sans-serif;
+}
+
+.nav-link {
+  text-decoration: underline;
+  text-decoration-color: white;
+  margin: 1.2vw;
+}
+
+.nav-link {
+  color: white;
+  border: 3px outset #91E098;
+  border-radius: 60px;
+  padding: 15px;
+
+}
+
+#header2 {
+
+    position: sticky; top: 0;
+
+      background-color: #a3a3a3;
+      height: 100px;
+      display: flex;
+    }
+
+#title2  {
+
+  font-family: Georgia;
+  color: white;
+  text-align: left ;
+  text-shadow: 2px 2px #f782d8ff;
+  padding-bottom: 10px;
+  padding-left: 20px;
+
+}
+
+
+
+
+
+  #nav-bar2 {
+    display: flex;
+     align-items: center;
+    margin-left: auto;
+    margin-right: 40px;
+
+  }
+
+.nav-link2 {
+  text-decoration: underline;
+  text-decoration-color: white;
+  margin: 1.2vw;
+}
+
+.nav-link2 {
+
+  color: white;
+  border: 3px outset #91E098;
+  border-radius: 60px;
+  padding: 15px;
+
+}
+
+.nav-link2:last-child {
+  margin-right: auto;
+
+
+
+
+
+
+}
+
+#intro {
+  width: 350px; 
+  height: 200px; 
+  background-color: ##faf9d9;
+  border: 2px solid black; 
+  padding: 10px; 
+  box-sizing: border-box; 
+  font-family: monospace;
+  margin: auto;
+
+
+
+  }
+
+
+
+.symbol {
+  position: relative;
+  bottom: 100px;
+}
+
+.logo {
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.logo2 {
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.wireframe {
+margin-top: 50px;
+  margin-left: 325px;
+
+}
+
+.StoryMatch {
+  text-shadow: 2px 2px lightblue;
+}
+
+.wireframe2 {
+  margin-top: 50px;
+  margin-left: 500px;
+}
+
+.branding {
+  margin-top: 50px;
+  margin-left: 300px;
+}
+.Brands {
+  width: 350px; 
+  height: 200px; 
+  background-color: ##faf9d9;
+  border: 2px solid black; 
+  padding: 10px; 
+  box-sizing: border-box; 
+  font-family: monospace;
+margin-top: 50px;
+  margin-left: 200px;
+}
+
+.Brand1 {
+   width: 300px; 
+    height: 150px; 
+    background-color: ##faf9d9;
+    border: 2px solid black; 
+    padding: 10px; 
+    box-sizing: border-box; 
+    font-family: monospace;
+  margin-top: 0px;
+    margin-left: 700px;
+}
+
+.mail {
+  background-color: #837877;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 630px;
+margin-top: 50px;
+}
+
+.Github {
+background-color: #837877;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 640px;
+margin-top: 100px;
+}
+
+a:hover, a:active {
+  background-color: #837877;
+}
+
+
+
+.dark-mode {
+background-color: black;
+color: white;
+}
+
+.contact {
+text-shadow: 2px 2px #837877
+
+}
